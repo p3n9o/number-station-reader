@@ -1,4 +1,4 @@
-# number-station-reader
+# [DEPRECATED] number-station-reader
 
 Vibe coded number station reading thingy
 
